@@ -1,0 +1,9 @@
+---
+Name: qr-code-routes
+After:
+  - '#coreroutes'
+---
+
+SilverStripe\Control\Director:
+  rules:
+    'qr-code-handler/v1/$id': 'Nobrainer\QrCode\Controllers\QrCodeController'

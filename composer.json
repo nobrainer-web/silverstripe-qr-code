@@ -1,0 +1,20 @@
+{
+    "name": "nobrainer/silverstripe-qr-code",
+    "description": "Create QR codes with redirection in Silverstripe CMS",
+    "type": "silverstripe-vendormodule",
+    "keywords": [
+        "silverstripe",
+        "CMS",
+        "QR",
+        "qrcode"
+    ],
+    "license": "BSD-3-Clause",
+    "require": {
+        "chillerlan/php-qrcode": "^5.0.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Nobrainer\\QrCode\\": "src/"
+        }
+    }
+}

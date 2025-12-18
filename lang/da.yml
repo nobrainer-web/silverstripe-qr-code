@@ -1,0 +1,7 @@
+da:
+  qrcode:
+    title: "Navn"
+    url_description: "Brug dette link til at bygge din URL med kampagne sporring i: <a href=\"https://ga-dev-tools.google/campaign-url-builder/\" target=\"_blank\">https://ga-dev-tools.google/campaign-url-builder/</a>"
+    test_link: "Test link: "
+    download_info: "Højre klik billedet og vælg download"
+    missing_url: "Sæt en URL og gem for at vise QR Code her"
