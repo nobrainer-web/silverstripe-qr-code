@@ -6,4 +6,6 @@ After:
 
 SilverStripe\Control\Director:
   rules:
+    # Old links on printed codes. Keep this route: it must keep working for existing codes.
     'qr-code-handler/v1/$id': 'Nobrainer\QrCode\Controllers\QrCodeController'
+    'qr-code-handler/v2/$hash': 'Nobrainer\QrCode\Controllers\QrCodeController'
